@@ -19,7 +19,7 @@ import { Icon } from '../../shared/icon';
         <div class="alert success" role="status">{{ message }}</div>
         <a class="btn btn-ghost btn-block" routerLink="/login"><app-icon name="arrow-left" [size]="18" />Volver a iniciar sesión</a>
       } @else {
-        <form (ngSubmit)="submit()" novalidate>
+        <form (submit)="$event.preventDefault(); submit()" novalidate>
           @if (error()) { <div class="alert error" role="alert">{{ error() }}</div> }
           <label class="field">
             <span>Correo electrónico</span>

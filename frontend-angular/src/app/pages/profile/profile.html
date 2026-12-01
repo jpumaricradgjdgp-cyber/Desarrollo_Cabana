@@ -15,7 +15,7 @@
     </header>
 
     <div class="cols">
-      <form class="card panel" (ngSubmit)="saveName()" novalidate>
+      <form class="card panel" (submit)="$event.preventDefault(); saveName()" novalidate>
         <h2><app-icon name="user" />Datos personales</h2>
         <label class="field">
           <span>Nombre</span>
